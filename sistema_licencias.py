@@ -2,7 +2,6 @@ from datetime import datetime
 import hashlib
 
 class SistemaLicencias:
-    """Sistema de licencias y activación"""
     
     def __init__(self):
         self.__licencias_activas = []

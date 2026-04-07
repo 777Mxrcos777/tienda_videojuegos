@@ -13,8 +13,8 @@ if __name__ == "__main__":
 
     print("\n POLIMORFISMO (métodos heredados):\n")
     for juego in [juego1, juego2, juego3]:
-        print(juego)                     # __str__
-        print(f"   {juego.mostrar_info()}")  # mostrar_info()
+        print(juego)                    
+        print(f"   {juego.mostrar_info()}")  
         print()
 
     print("\n ENCAPSULAMIENTO (getters/setters con validación):\n")
